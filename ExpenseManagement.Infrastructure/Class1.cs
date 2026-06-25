@@ -1,12 +1,7 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
-
-namespace ExpenseManagement.Infrastructure
+﻿namespace ExpenseManagement.Infrastructure
 {
     public class Class1
     {
+
     }
 }

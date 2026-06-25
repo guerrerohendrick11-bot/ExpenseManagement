@@ -36,6 +36,42 @@
             "related": ".pdb;.xml"
           }
         }
+      },
+      "ExpenseManagement.Application/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "ExpenseManagement.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ExpenseManagement.Application.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ExpenseManagement.Application.dll": {}
+        }
+      },
+      "ExpenseManagement.Domain/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "compile": {
+          "bin/placeholder/ExpenseManagement.Domain.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ExpenseManagement.Domain.dll": {}
+        }
+      },
+      "ExpenseManagement.Infrastructure/1.0.0": {
+        "type": "project",
+        "framework": ".NETCoreApp,Version=v10.0",
+        "dependencies": {
+          "ExpenseManagement.Domain": "1.0.0"
+        },
+        "compile": {
+          "bin/placeholder/ExpenseManagement.Infrastructure.dll": {}
+        },
+        "runtime": {
+          "bin/placeholder/ExpenseManagement.Infrastructure.dll": {}
+        }
       }
     }
   },
@@ -75,10 +111,27 @@
         "microsoft.openapi.2.0.0.nupkg.sha512",
         "microsoft.openapi.nuspec"
       ]
+    },
+    "ExpenseManagement.Application/1.0.0": {
+      "type": "project",
+      "path": "../ExpenseManagement.Application/ExpenseManagement.Application.csproj",
+      "msbuildProject": "../ExpenseManagement.Application/ExpenseManagement.Application.csproj"
+    },
+    "ExpenseManagement.Domain/1.0.0": {
+      "type": "project",
+      "path": "../ExpenseManagement.Domain/ExpenseManagement.Domain.csproj",
+      "msbuildProject": "../ExpenseManagement.Domain/ExpenseManagement.Domain.csproj"
+    },
+    "ExpenseManagement.Infrastructure/1.0.0": {
+      "type": "project",
+      "path": "../ExpenseManagement.Infrastructure/ExpenseManagement.Infrastructure.csproj",
+      "msbuildProject": "../ExpenseManagement.Infrastructure/ExpenseManagement.Infrastructure.csproj"
     }
   },
   "projectFileDependencyGroups": {
     "net10.0": [
+      "ExpenseManagement.Application >= 1.0.0",
+      "ExpenseManagement.Infrastructure >= 1.0.0",
       "Microsoft.AspNetCore.OpenApi >= 10.0.5"
     ]
   },
@@ -113,7 +166,14 @@
       "frameworks": {
         "net10.0": {
           "targetAlias": "net10.0",
-          "projectReferences": {}
+          "projectReferences": {
+            "C:\\Users\\USUARIO\\OneDrive\\Desktop\\Blazer\\ExpenseManagement\\ExpenseManagement.Application\\ExpenseManagement.Application.csproj": {
+              "projectPath": "C:\\Users\\USUARIO\\OneDrive\\Desktop\\Blazer\\ExpenseManagement\\ExpenseManagement.Application\\ExpenseManagement.Application.csproj"
+            },
+            "C:\\Users\\USUARIO\\OneDrive\\Desktop\\Blazer\\ExpenseManagement\\ExpenseManagement.Infrastructure\\ExpenseManagement.Infrastructure.csproj": {
+              "projectPath": "C:\\Users\\USUARIO\\OneDrive\\Desktop\\Blazer\\ExpenseManagement\\ExpenseManagement.Infrastructure\\ExpenseManagement.Infrastructure.csproj"
+            }
+          }
         }
       },
       "warningProperties": {

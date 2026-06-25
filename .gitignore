@@ -1,0 +1,72 @@
+# Build results
+[Bb]in/
+[Oo]bj/
+
+# Visual Studio
+.vs/
+*.user
+*.userosscache
+*.suo
+*.rsuser
+*.sln.docstates
+
+# Rider
+.idea/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Test Results
+TestResults/
+
+# NuGet
+packages/
+*.nupkg
+*.snupkg
+
+# Generated files
+Generated/
+*.g.cs
+*.generated.cs
+
+# Publish output
+publish/
+artifacts/
+
+# ASP.NET Scaffolding
+ScaffoldingReadMe.txt
+
+# Entity Framework
+*.mdf
+*.ldf
+
+# Local configuration
+appsettings.Development.json
+appsettings.Local.json
+secrets.json
+
+# User secrets
+**/secrets.json
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Coverage
+coverage/
+*.coverage
+*.coveragexml
+
+# JetBrains
+_ReSharper*/
+*.DotSettings.user
+
+# Azure
+PublishProfiles/
+
+# Node (si el proyecto usa frontend)
+node_modules/
+dist/

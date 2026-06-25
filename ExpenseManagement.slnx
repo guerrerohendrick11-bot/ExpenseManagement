@@ -1,1 +1,9 @@
-<Solution />
+<Solution>
+  <Folder Name="/Elementos de la solución/">
+    <File Path=".gitignore" />
+  </Folder>
+  <Project Path="ExpenseManagement.API/ExpenseManagement.API.csproj" />
+  <Project Path="ExpenseManagement.Application/ExpenseManagement.Application.csproj" Id="a63f49f1-5601-42a2-a4fc-4b15f87d5db8" />
+  <Project Path="ExpenseManagement.Domain/ExpenseManagement.Domain.csproj" Id="a8b4ab02-52d6-468a-9d2c-c8d1fb03f2ac" />
+  <Project Path="ExpenseManagement.Infrastructure/ExpenseManagement.Infrastructure.csproj" Id="e108c732-ec8a-4b18-9849-705854c53f5a" />
+</Solution>
